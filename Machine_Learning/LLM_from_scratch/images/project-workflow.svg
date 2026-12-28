@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 540" width="1640" height="540" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#111111">
+<title id="t">Project workflow: three stages of building an LLM</title>
+<desc id="d">Stage 1: data preparation and sampling, attention mechanism, and LLM architecture feed into building an LLM. Pretraining leads to Stage 2, the foundation model, with training loop, model evaluation, and loading pretrained weights. Fine-tuning leads to Stage 3: a classifier, using a dataset with class labels, and a personal assistant, using an instruction dataset.</desc>
+<defs><marker id="a" viewBox="0 0 12 8" refX="11" refY="4" markerWidth="20" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 4L0 8z" fill="#111111"/></marker></defs>
+<rect width="1640" height="540" fill="#ffffff"/>
+<text x="104" y="53.2" text-anchor="middle" font-size="32" font-weight="bold">STAGE 1</text>
+<text x="897" y="53.2" text-anchor="middle" font-size="32" font-weight="bold">STAGE 2</text>
+<text x="1453" y="53.2" text-anchor="middle" font-size="32" font-weight="bold">STAGE 3</text>
+<rect x="24" y="92" width="166" height="102" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="107" y="124.05" text-anchor="middle" font-size="23">1) Data</text>
+<text x="107" y="151.05" text-anchor="middle" font-size="23">preparation</text>
+<text x="107" y="178.05" text-anchor="middle" font-size="23">&amp; sampling</text>
+<rect x="204" y="92" width="166" height="102" rx="14" fill="#dffbd8" stroke="#111111" stroke-width="2" stroke-dasharray="12 6"/>
+<text x="287" y="137.55" text-anchor="middle" font-size="23" font-weight="bold">2) Attention</text>
+<text x="287" y="164.55" text-anchor="middle" font-size="23" font-weight="bold">mechanism</text>
+<rect x="384" y="92" width="166" height="102" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="467" y="137.55" text-anchor="middle" font-size="23">3) LLM</text>
+<text x="467" y="164.55" text-anchor="middle" font-size="23">architecture</text>
+<rect x="660" y="92" width="144" height="102" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="732" y="137.55" text-anchor="middle" font-size="23">5) Training</text>
+<text x="732" y="164.55" text-anchor="middle" font-size="23">loop</text>
+<rect x="816" y="92" width="144" height="102" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="888" y="137.55" text-anchor="middle" font-size="23">6) Model</text>
+<text x="888" y="164.55" text-anchor="middle" font-size="23">evaluation</text>
+<rect x="972" y="92" width="144" height="102" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1044" y="124.05" text-anchor="middle" font-size="23">7) Load</text>
+<text x="1044" y="151.05" text-anchor="middle" font-size="23">pretrained</text>
+<text x="1044" y="178.05" text-anchor="middle" font-size="23">weights</text>
+<rect x="66" y="260" width="426" height="90" rx="20" fill="#c9ebf5" stroke="#111111" stroke-width="2"/>
+<text x="279" y="314.45" text-anchor="middle" font-size="27">Building an LLM</text>
+<rect x="692" y="260" width="416" height="90" rx="20" fill="#c9ebf5" stroke="#111111" stroke-width="2"/>
+<text x="900" y="314.45" text-anchor="middle" font-size="27">Foundation model</text>
+<rect x="1298" y="176" width="310" height="90" rx="20" fill="#c9ebf5" stroke="#111111" stroke-width="2"/>
+<text x="1453" y="230.45" text-anchor="middle" font-size="27">Classifier</text>
+<rect x="1298" y="344" width="310" height="90" rx="20" fill="#c9ebf5" stroke="#111111" stroke-width="2"/>
+<text x="1453" y="398.45" text-anchor="middle" font-size="27">Personal assistant</text>
+<path d="M107 194V257" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M287 194V257" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M467 194V257" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M732 194V257" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M888 194V257" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1044 194V257" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M492 305H689" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1108 293Q1200 238 1295 222" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1108 321Q1200 376 1295 390" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<rect x="508" y="242" width="168" height="48" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="592" y="274.05" text-anchor="middle" font-size="23">4) Pretraining</text>
+<rect x="1126" y="136" width="164" height="48" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1208" y="168.05" text-anchor="middle" font-size="23">8) Fine-tuning</text>
+<rect x="1126" y="424" width="164" height="48" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="1208" y="456.05" text-anchor="middle" font-size="23">9) Fine-tuning</text>
+<text x="1453" y="109.05" text-anchor="middle" font-size="23">Dataset with class labels</text>
+<path d="M1453 122V173" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+<text x="1453" y="516.05" text-anchor="middle" font-size="23">Instruction dataset</text>
+<path d="M1453 488V437" fill="none" stroke="#111111" stroke-width="2" marker-end="url(#a)"/>
+</svg>
